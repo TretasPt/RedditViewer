@@ -1,5 +1,11 @@
 # Reddit Viewer
 
+## Archival Note
+
+This app may break if reddit changes anything. I thought it would have been broken by now since the API changes but that doesn't seem to be the case.
+Basic functionality is achieved but a lot of polishing would be needed.
+If I come back to this project, a majour rewrite may be needed to implement better data visualization and OAuth usage for official API use.
+
 ## Objective
 
 Get a text based version of all of a user's activity. The output is suposed to be user freindly, but able to be seen in any console terminal.
